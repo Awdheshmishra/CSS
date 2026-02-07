@@ -1,0 +1,18 @@
+#first{
+    color: red;
+}
+#second{
+    color: blue;
+}
+*{
+    color: black;
+}
+#first{
+    color: #000000;
+
+ 
+}
+
+#second{
+    color: rgb(68, 255, 0);
+}
